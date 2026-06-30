@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ADA Privacy Policy | 隐私政策 | 隱私政策</title>
+<meta name="description" content="ADA Privacy Policy — UPMIC (Shenzhen) Technology Co., Ltd. Available in English, Simplified Chinese and Traditional Chinese.">
+<!--
+  Hreflang for SEO and search engine indexing.
+  Search engines and Google Play crawlers may use these to map locale-specific traffic
+  to the right localized URL while still treating the English version as the canonical fallback.
+-->
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh-CN.html">
+<link rel="alternate" hreflang="zh-Hant" href="zh-TW.html">
+<link rel="alternate" hreflang="x-default" href="en.html">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue","PingFang SC","PingFang TC",sans-serif;
+    color:#1f2937;background:#fff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:32px 22px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  .card{
+    width:100%;max-width:520px;text-align:center;
+    background:linear-gradient(135deg,#f0f7ff 0%,#fafcff 100%);
+    border:1px solid #dbeafe;border-radius:16px;
+    padding:32px 24px;
+  }
+  h1{font-size:24px;font-weight:700;color:#0f172a;margin-bottom:6px;letter-spacing:-0.3px}
+  .subtitle{font-size:13px;color:#64748b;margin-bottom:24px}
+  .lang-list{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+  .lang-list a{
+    display:block;padding:14px 18px;
+    font-size:15px;color:#0f172a;text-decoration:none;
+    background:#fff;border:1px solid #e5e7eb;border-radius:12px;
+    transition:border-color .15s,transform .1s;
+    font-weight:500;
+  }
+  .lang-list a:hover{border-color:#3168C8}
+  .lang-list a:active{transform:scale(.98)}
+  .lang-list .lang-name{display:block;font-size:16px;color:#0f172a;font-weight:600;margin-bottom:2px}
+  .lang-list .lang-native{font-size:12px;color:#64748b;font-weight:400}
+  .meta{margin-top:22px;font-size:12px;color:#94a3b8}
+  .meta a{color:#3168C8;text-decoration:none}
+  .noscript-banner{
+    margin-top:18px;padding:10px 14px;
+    background:#fef3c7;border:1px solid #fde68a;border-radius:8px;
+    font-size:13px;color:#92400e;
+  }
+
+  @media (prefers-color-scheme:dark){
+    body{background:#1c1c1e;color:#e5e7eb}
+    .card{background:linear-gradient(135deg,#1e293b 0%,#1c1c1e 100%);border-color:#334155}
+    h1{color:#f1f5f9}
+    .subtitle{color:#94a3b8}
+    .lang-list a{background:#2c2c2e;border-color:#334155;color:#f1f5f9}
+    .lang-list a:hover{border-color:#60a5fa}
+    .lang-list .lang-name{color:#f1f5f9}
+    .lang-list .lang-native{color:#94a3b8}
+    .meta{color:#64748b}
+    .meta a{color:#60a5fa}
+    .noscript-banner{background:rgba(254,243,199,.12);border-color:rgba(253,230,138,.3);color:#fcd34d}
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>ADA Privacy Policy</h1>
+  <div class="subtitle">UPMIC (Shenzhen) Technology Co., Ltd.</div>
+
+  <div class="lang-list">
+    <a href="en.html" hreflang="en">
+      <span class="lang-name">English</span>
+      <span class="lang-native">Default · Recommended for international users</span>
+    </a>
+    <a href="zh-CN.html" hreflang="zh-CN">
+      <span class="lang-name">简体中文</span>
+      <span class="lang-native">Simplified Chinese</span>
+    </a>
+    <a href="zh-TW.html" hreflang="zh-Hant">
+      <span class="lang-name">繁體中文</span>
+      <span class="lang-native">Traditional Chinese</span>
+    </a>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">
+      JavaScript is disabled. Please tap a language above to view the policy.
+    </div>
+  </noscript>
+
+  <div class="meta">
+    Version v1.0 · Effective 14 May 2026 ·
+    <a href="mailto:mikeli.server@gmail.com">Contact</a>
+  </div>
+</div>
+
+<script>
+  /* Auto-redirect to user's preferred language.
+   * Strategy: if URL has no `?stay` flag, detect navigator language and redirect.
+   * `?stay` allows manual landing on this index page (useful for sharing the multi-lang entry).
+   */
+  (function(){
+    try {
+      var search = (window.location.search || '').toLowerCase();
+      if (search.indexOf('stay') !== -1) return;
+      var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'en'];
+      for (var i = 0; i < langs.length; i++) {
+        var raw = (langs[i] || '').toLowerCase();
+        if (!raw) continue;
+        if (raw === 'zh-tw' || raw === 'zh-hk' || raw === 'zh-mo' || raw === 'zh-hant' || raw.indexOf('zh-hant') === 0) {
+          window.location.replace('zh-TW.html');
+          return;
+        }
+        if (raw === 'zh' || raw === 'zh-cn' || raw === 'zh-sg' || raw === 'zh-hans' || raw.indexOf('zh-hans') === 0 || raw.indexOf('zh-cn') === 0) {
+          window.location.replace('zh-CN.html');
+          return;
+        }
+        if (raw.indexOf('en') === 0) {
+          window.location.replace('en.html');
+          return;
+        }
+      }
+      /* Unknown locale → fallback to English (Google Play reviewers default here). */
+      window.location.replace('en.html');
+    } catch (e) {
+      /* Any error → stay on this page so user can pick manually. */
+    }
+  })();
+</script>
+
+</body>
+</html>
